@@ -3,7 +3,7 @@ h1 {
 	color: white;
 	text-align: center;
 	font-weight: bolder;
-	background-image: url("assets/zanarkand-header.png");
+	/* background-image: url("assets/zanarkand-header.png"); */
 	background-position: center;
 
 	display: grid;
@@ -163,6 +163,16 @@ head {
 }
 
 
+.img2 {
+	/* border: 5px solid black; */
+	max-width: 500px;	
+	height: 300px;
+	margin: auto;
+	padding: 5px;
+	object-fit: scale-down;
+	display: block;
+}
+
 .track {
 	/* margin: 0; */
 	overflow-x: hidden;
@@ -208,4 +218,12 @@ body {
 	margin: 0;
 	padding: 0;
 }
+
+footer {
+	display: flex;
+	justify-content: space-between;
+	border-top: 1px solid #fff;
+}
+
+
 
