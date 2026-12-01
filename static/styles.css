@@ -152,6 +152,48 @@ head {
 	width: auto;
 }
 
+.left {
+	border: 5px solid black;
+	display: flex;
+	float: left;
+	margin-left: auto;
+	margin-right: auto;
+	width: auto;
+}
+
+.right {
+	border: 5px solid black;
+	display: flex;
+	float: right;
+	margin-left: auto;
+	margin-right: auto;
+	width: auto;	
+}
+
+.text-right {
+	text-align: right;
+}
+
+.size-right {
+	border: 5px solid black;
+	display: block;
+	float: right;
+	margin-left: auto;
+	margin-right: auto;
+	width: auto;
+	max-width: 750px;	
+}
+
+.size-left {
+	border: 5px solid black;
+	display: block;
+	float: left;
+	margin-left: auto;
+	margin-right: auto;
+	width: auto;
+	max-width: 350px;	
+}
+
 .img {
 	/* border: 5px solid black; */
 	max-width: 300px;	
