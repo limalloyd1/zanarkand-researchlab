@@ -12,6 +12,18 @@ h1 {
 	height: 25vh;
 }
 
+label {
+	color: white;
+}
+
+.mailing-form {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 10px;
+	padding: 15px;
+}
+
 h2 {
 	color: white;
 	text-align: center;
@@ -169,6 +181,12 @@ head {
 	display: block;
 }
 
+.menu img {
+	max-width: 35px;
+	height: auto;
+	object-fit: scale-down;
+	display: block;	
+}
 
 .img2 {
 	/* border: 5px solid black; */
@@ -192,7 +210,7 @@ head {
 	height: 20px;
 	background-color: darkslategray;
 
-	animation: flyAcross 8s linear infinite;
+	animation: flyAcross 12s linear infinite;
 }
 
 video {
