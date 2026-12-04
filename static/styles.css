@@ -43,7 +43,7 @@ h4 {
 }
 
 a {
-	color: red;
+	color: white;
 	text-align: center;
 }
 
@@ -56,6 +56,12 @@ p {
 	text-align: center;
 	margin-left: auto;
 	margin-right: auto;
+
+	max-width: 800px;
+	padding: 15px 20px;
+	background-color: blue;
+	border: 2px solid darkblue;
+	border-radius: 6px;
 }
 
 head {
@@ -76,7 +82,7 @@ head {
 }
 
 .box-2 {
-	background-color: red;
+	background-color: blue;
 	display: flex;
 	justify-content: center;
 	align-items: center;
@@ -201,17 +207,25 @@ head {
 .track {
 	/* margin: 0; */
 	overflow-x: hidden;
-	background-color: darkslategray;
+	background-color: gray;
 }
 
 
 .mover {
 	width: 100vw;
 	height: 20px;
-	background-color: darkslategray;
+	background-color: gray;
 
 	animation: flyAcross 32s linear infinite;
 }
+
+.mover p {
+	color: white;
+	text-align: center;
+	margin-left: auto;
+	margin-right: auto;
+}
+
 
 video {
 	display: block;
