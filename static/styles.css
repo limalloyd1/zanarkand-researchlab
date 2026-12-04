@@ -3,12 +3,14 @@ h1 {
 	color: white;
 	text-align: center;
 	font-weight: bolder;
-	background-image: url("assets/zanarkand-header.png"); 
+	background-image: url("assets/banner3.png");
+	background-size: 100% 100%;
 	background-position: center;
+	background-repeat: no-repeat;
 
 	display: grid;
 	place-items: center;
-	width: 100vw;
+	max-width: 100vw;
 	height: 25vh;
 }
 
