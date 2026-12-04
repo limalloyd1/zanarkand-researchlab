@@ -3,7 +3,7 @@ h1 {
 	color: white;
 	text-align: center;
 	font-weight: bolder;
-	/* background-image: url("assets/zanarkand-header.png"); */
+	background-image: url("assets/zanarkand-header.png"); 
 	background-position: center;
 
 	display: grid;
@@ -265,7 +265,12 @@ video {
 body {
 	/* add fonts to body text */	
 	font-family: "Lucida Console", "Courier New", monospace;
+	background-image: linear-gradient(rgba(0, 0, 0.2, 0.3), rgba(0, 0, 0.3, 0.3)), url("assets/botlab2.gif");
+	background-size: cover;
 	background-color: black;
+	background-position: center;
+	background-repeat: no-repeat;
+	background-attachment: fixed;
 	margin: 0;
 	padding: 0;
 }
