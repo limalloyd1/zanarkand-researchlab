@@ -1,23 +1,37 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>	
-	<link rel="stylesheet" href=static/styles.css>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="stylesheet" href="static/styles.css?v=3">
 	<!-- Add webpage tab logo -->
+	<title>Zanarkand Research Lab</title>
+
+	<!-- Tells the browser where to find Three.js for static/js/wireframe-bg.js -->
+	<script type="importmap">
+	{ "imports": {
+		"three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+		"three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+	} }
+	</script>
+</head>
+<body>	
+	<!-- Background layer: pinned to the viewport, behind everything. Inline style so it works even if the CSS is cached. -->
+	<canvas id="bg" aria-hidden="true" style="position:fixed;top:0;left:0;width:100vw;height:100vh;z-index:-1;pointer-events:none;display:block;"></canvas>
+
 	<div class="track">
 		<div class="mover">
 			<p2>*rethinking human agency in cyberspace + redefining programmatic expression</p2>
 		</div>
 	</div>
-	<title>Zanarkand Research Lab</title>
-</head>
-<body>	
+
 	<!--h1>Zanarkand Research Labs</h1-->
 	<img src="static/assets/zanarkand-ascii-art.png" alt="header logo" class="header-image">
 		<h2>Rethinking Human Agency in Cyberspace</h2>
 		<!--Set Zanarkand Picture behind this text -->	
 		<hr />
 			<h3>As fields in art and science change due to new technologies in automation, a new definition of what it means to be productive as a human is taking form. This page on the web will stand as a symbol of human agency through the ingenuity of creation.</h3>
-			<hr />
+			<hr >
 			<!-- Insert nav buttons here -->
 			<!--nav>
 				<span class="menu">
@@ -30,7 +44,7 @@
 						<img src="static/assets/home.png">
 					</a>
 			</nav-->
-	
+
 			<div class="box-2">
 				<div class="btn btn-two">
 					<a href="gifpage.html">
@@ -65,8 +79,12 @@
 				</form>
 				<!-- Add mailing list here -->
 			</div>
+
+	<footer>
+		<p> Zanarkand Research Labs 2026 </p>
+	</footer>
+
+	<!-- Loaded last so the page content renders first -->
+	<script type="module" src="static/js/wireframe-bg.js?v=3"></script>
 </body>
-<footer>
-	<p> Zanarkand Research Labs 2026 </p>
-</footer>
 </html>
